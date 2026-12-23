@@ -187,8 +187,10 @@ td:last-child,thead th:last-child{padding-right:0;white-space:nowrap;color:var(-
 .giris p{margin-top:1.3rem;font-size:1.15rem;max-width:34rem}
 .giris figure{position:relative;min-height:24rem;overflow:hidden}
 .giris figure img{position:absolute;inset:0;filter:saturate(.55)}
-.kirinti{font-size:.94rem;padding:.9rem var(--kenar);border-bottom:1px solid var(--cizgi);color:var(--gri)}
-.kirinti ol{list-style:none;display:flex;flex-wrap:wrap;gap:.3rem .6rem;padding:0}
+.kirinti{font-size:.94rem;padding:.3rem var(--kenar);border-bottom:1px solid var(--cizgi);color:var(--gri)}
+.kirinti ol{list-style:none;display:flex;flex-wrap:wrap;gap:0 .6rem;padding:0}
+.kirinti li{line-height:1.25;padding:.7rem 0}
+.kirinti a{display:inline-block;padding:.7rem .35rem;margin:-.7rem -.35rem}
 .kirinti li+li::before{content:"/";margin-right:.6rem}
 .alan{display:grid;grid-template-columns:4fr 8fr;gap:1rem clamp(2rem,5vw,5rem);padding:clamp(2.8rem,5vw,4.6rem) 0;border-bottom:1px solid var(--cizgi)}
 .alanlar{padding:clamp(1rem,3vw,2.5rem) var(--kenar) clamp(3.5rem,6vw,6rem)}
